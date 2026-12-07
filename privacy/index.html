@@ -204,11 +204,10 @@ footer{
     <section>
       <h2>4. Advertising</h2>
       <p>
-        The free version of the game displays interstitial advertisements at
-        natural intervals and optional rewarded advertisements that grant
-        in-game rewards (such as bonus chests) when you choose to watch them.
-        Purchasing Premium removes mandatory interstitial advertisements, while
-        optional rewarded advertisements remain available if chosen by the user.
+        In the current Android build, the free version can show a standard
+        interstitial after a completed outfit when the player chooses to continue.
+        Android has no banner or rewarded ads in this build. Pro removes
+        interstitial ads. iOS and older releases may offer optional rewarded ads.
       </p>
       <p>
         Advertisements are provided through <strong>Google AdMob</strong>.
@@ -225,12 +224,14 @@ footer{
     <section>
       <h2>5. Analytics and technical diagnostics</h2>
       <p>
-        The game includes <strong>Google Firebase Analytics</strong>, which is
-        disabled by default and can be optionally enabled or disabled by the
-        user or parent in the game’s settings menu. When enabled, Firebase
-        Analytics processes anonymous usage events (such as feature interactions,
-        session metrics, purchase events, and app stability/crash diagnostics)
-        to help us improve gameplay and fix technical issues.
+        The game includes <strong>Google Firebase Analytics</strong>. In the
+        current Android build, usage analytics is off by default. A parent can
+        turn it on or off in the Parents area. When enabled, Firebase processes
+        app-instance identifiers and usage events, such as session metrics
+        and completed outfits, to help improve the game. This Android build
+        does not request the Android advertising ID permission and disables
+        Firebase advertising ID collection and ad personalization. Analytics
+        settings and events can differ on iOS and older releases.
       </p>
       <p>
         Unity In-App Purchasing also processes transient technical diagnostics
@@ -451,12 +452,10 @@ footer{
     <section>
       <h2>4. Reklamlar</h2>
       <p>
-        Oyunun ücretsiz sürümünde belirli oyun aralıklarında geçiş reklamları
-        ve kullanıcının kendi isteğiyle izleyerek oyun içi ödül (ek sandık gibi)
-        kazanabileceği isteğe bağlı ödüllü reklamlar gösterilir. Premium satın
-        alındığında zorunlu geçiş reklamları tamamen kapanır; isteğe bağlı
-        ödüllü reklamlar ise yalnızca kullanıcı tercih ederse kullanılabilir
-        kalır.
+        Güncel Android paketinde ücretsiz oyuncular, bir kombini tamamlayıp
+        devam etmeyi seçtiklerinde standart geçiş reklamı görebilir. Bu Android
+        paketinde banner ve ödüllü reklam yer almaz. Pro geçiş reklamlarını
+        kaldırır. iOS ve eski sürümlerde isteğe bağlı ödüllü reklamlar bulunabilir.
       </p>
       <p>
         Reklamlar <strong>Google AdMob</strong> altyapısı üzerinden sunulur.
@@ -474,13 +473,14 @@ footer{
     <section>
       <h2>5. Analiz ve teknik tanılama verileri</h2>
       <p>
-        Oyunda <strong>Google Firebase Analytics</strong> yer alır. Bu analiz
-        özelliği varsayılan olarak kapalıdır ve kullanıcı veya ebeveyn
-        tarafından oyunun ayarlar menüsünden isteğe bağlı olarak açılıp
-        kapatılabilir. Etkinleştirildiğinde Firebase Analytics; oyun deneyimini
-        iyileştirmek ve teknik hataları gidermek amacıyla anonim kullanım
-        olaylarını (özellik etkileşimleri, oturum süreleri, satın alma olayları
-        ve çökme/performans verileri) işler.
+        Oyunda <strong>Google Firebase Analytics</strong> yer alır. Güncel
+        Android paketinde kullanım analizi varsayılan olarak kapalıdır.
+        Ebeveyn alanından açılıp kapatılabilir. Analiz açıkken Firebase, oyunu
+        iyileştirmek amacıyla uygulama örneği tanımlayıcılarını ve oturum
+        ölçümleri ile tamamlanan kombinler gibi kullanım olaylarını işler.
+        Bu Android paketi Android reklam kimliği iznini istemez. Firebase'in
+        reklam kimliği toplama ve reklam kişiselleştirme ayarları kapalıdır.
+        Analiz ayarları ve olayları iOS ve eski sürümlerde farklı olabilir.
       </p>
       <p>
         Unity In-App Purchasing da satın alma işlevini sürdürmek için geçici
